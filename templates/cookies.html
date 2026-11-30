@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block title %}Cookie Policy — VoxCraft{% endblock %}
+{% block meta_description %}How VoxCraft uses cookies, local storage, and similar technologies for analytics, ads, preferences, and essential site functions. Manage your choices anytime.{% endblock %}
+
+{% block content %}
+<section class="section" style="max-width:760px;">
+  <div class="section__head">
+    <span class="section__eyebrow">Legal</span>
+    <h1 class="section__title">Cookie Policy</h1>
+    <p class="section__sub">Last updated: 30 November 2026</p>
+  </div>
+
+  <div class="panel" style="color:var(--text-mid);line-height:1.75;">
+    <p>This page explains how VoxCraft uses cookies, local storage, and similar technologies when you use <a href="{{ url_for('landing') }}" style="color:var(--brass-hi)">voxcraft.site</a> and related tools (text-to-speech, video redub, transcription, music, and audio editors). It sits alongside our <a href="{{ url_for('privacy') }}" style="color:var(--brass-hi)">Privacy Policy</a> and <a href="{{ url_for('terms') }}" style="color:var(--brass-hi)">Terms of Service</a>.</p>
+
+    <h2 style="color:var(--text-hi);margin:22px 0 8px;font-size:1.1rem;">What cookies and similar tech are</h2>
+    <p>Cookies are small text files stored on your device by a website. We also use browser local storage and session storage for preferences and short-lived tool state. Some third parties we load (analytics or ads) may set their own cookies. This policy covers all of those categories as they apply to VoxCraft.</p>
+
+    <h2 style="color:var(--text-hi);margin:22px 0 8px;font-size:1.1rem;">Your consent choice</h2>
+    <p>When Google Analytics is enabled on the site, we show a consent banner on first visit (and again in a new private/incognito window, because that session starts with an empty storage). You can Accept or Decline. Google Analytics scripts and cookies load only after you Accept. Declining means no Google Analytics request is made. You can change your mind later via the <strong>Cookie settings</strong> link in the site footer.</p>
+    <p style="margin-top:10px;">Your choice is stored in your browser under the key <code style="color:var(--brass-hi)">voxcraft_consent_v1</code> (local storage). That value is not sent to our servers as a tracking identifier. In private/incognito mode, local storage is isolated and typically cleared when the window closes, so the banner appears again on the next private session.</p>
+
+    <h2 style="color:var(--text-hi);margin:22px 0 8px;font-size:1.1rem;">Categories we use</h2>
+
+    <h3 style="color:var(--text-hi);margin:16px 0 6px;font-size:1rem;">1. Strictly necessary / functional</h3>
+    <p>These keep the product working. They do not require marketing consent.</p>
+    <ul style="padding-left:18px;margin-top:8px;">
+      <li><strong>Consent preference</strong> — <code style="color:var(--brass-hi)">voxcraft_consent_v1</code> in local storage records whether you accepted or declined analytics cookies so we do not ask every page load in the same browser profile.</li>
+      <li><strong>Session and tool state</strong> — short-lived session storage (and occasionally temporary server-side job IDs) so features like “Send to another tool,” in-progress redub review, or download links can finish without re-uploading. These are not used for advertising and expire quickly (on the order of minutes to a few hours).</li>
+      <li><strong>Free-tier usage limits</strong> — we use a hashed combination of IP and a browser fingerprint-style signal to enforce fair free limits. This is not a long-lived marketing cookie; records are pruned on a rolling basis (see Privacy Policy).</li>
+      <li><strong>Security / rate limits</strong> — temporary counters for contact form and similar endpoints to reduce spam and abuse.</li>
+    </ul>
+
+    <h3 style="color:var(--text-hi);margin:16px 0 6px;font-size:1rem;">2. Analytics (optional — requires Accept)</h3>
+    <p>If you Accept, we load <strong>Google Analytics 4</strong> (measurement ID configured on the server). GA4 helps us understand which pages and tools are used, approximate geography, device type, and referrers so we can improve the product. We request IP anonymization where the library supports it. Typical cookies include <code style="color:var(--brass-hi)">_ga</code>, <code style="color:var(--brass-hi)">_ga_*</code>, and related Google Analytics identifiers. If you later Decline via Cookie settings, we clear those first-party GA cookies from this site and stop loading the script (a reload may be required after withdrawing consent).</p>
+    <p style="margin-top:10px;"><strong>Plausible Analytics</strong> (when enabled) is cookieless and privacy-oriented. It does not set tracking cookies and is not gated by the Accept button. It only records aggregated page views under the domain we configure.</p>
+
+    <h3 style="color:var(--text-hi);margin:16px 0 6px;font-size:1rem;">3. Advertising (free tier)</h3>
+    <p>On free-tier pages we may load ad networks such as Adsterra and, where approved, Google AdSense. Those networks can set their own cookies or use similar identifiers to serve and measure ads. Ad scripts are controlled separately from the analytics consent banner; Pro subscribers do not see the same ad placements. For details on what those networks collect, see their privacy policies. You can also use browser controls, extensions, or industry opt-outs (for example Google’s ad settings) to limit ad personalization.</p>
+
+    <h2 style="color:var(--text-hi);margin:22px 0 8px;font-size:1.1rem;">What we do not do with cookies</h2>
+    <ul style="padding-left:18px;">
+      <li>We do not sell your personal data.</li>
+      <li>We do not use cookies to train public AI models on your scripts or uploads.</li>
+      <li>We do not load Google Analytics before you Accept (when the consent UI is active).</li>
+      <li>Audio and video you process for tools are handled under the Privacy Policy retention rules; they are not stored as marketing cookies.</li>
+    </ul>
+
+    <h2 style="color:var(--text-hi);margin:22px 0 8px;font-size:1.1rem;">How long data lasts</h2>
+    <ul style="padding-left:18px;">
+      <li><strong>Consent choice</strong> — until you clear site data, change the setting, or (in private mode) close the private window.</li>
+      <li><strong>Google Analytics cookies</strong> — set by Google; typically up to about 2 years for the main client ID unless you clear them or withdraw consent on this site.</li>
+      <li><strong>Tool session / transfer data</strong> — minutes to a short number of hours, then discarded.</li>
+      <li><strong>Usage-limit records</strong> — pruned after roughly two months as described in the Privacy Policy.</li>
+    </ul>
+
+    <h2 style="color:var(--text-hi);margin:22px 0 8px;font-size:1.1rem;">Managing cookies and storage</h2>
+    <ul style="padding-left:18px;">
+      <li>Use the <strong>Cookie settings</strong> link in the footer (when analytics is configured) to open the banner again and Accept or Decline.</li>
+      <li>Clear cookies and site data for voxcraft.site in your browser settings to remove GA cookies and the stored consent value.</li>
+      <li>Private/incognito windows start without prior consent storage, so the banner is shown again for that session.</li>
+      <li>Browser extensions and OS-level tracking protection can block third-party cookies; the site still works for core tools.</li>
+    </ul>
+
+    <h2 style="color:var(--text-hi);margin:22px 0 8px;font-size:1.1rem;">Third parties at a glance</h2>
+    <ul style="padding-left:18px;">
+      <li>Google Analytics 4 — only after Accept.</li>
+      <li>Plausible — cookieless analytics when enabled.</li>
+      <li>Adsterra / Google AdSense — advertising on free tier; their own cookies may apply.</li>
+      <li>Payment (Freemius), email (Resend), and processing APIs used for TTS, translation, or transcription are covered in the Privacy Policy; they are not primarily cookie-based trackers on the marketing site.</li>
+    </ul>
+
+    <h2 style="color:var(--text-hi);margin:22px 0 8px;font-size:1.1rem;">Changes</h2>
+    <p>If we change how we use cookies or similar technologies in a material way, we will update the date at the top of this page. Continued use after a change means you accept the updated policy for the technologies described here.</p>
+
+    <h2 style="color:var(--text-hi);margin:22px 0 8px;font-size:1.1rem;">Contact</h2>
+    <p>Questions about cookies or this policy: <a href="mailto:support@voxcraft.site" style="color:var(--brass-hi)">support@voxcraft.site</a> or the <a href="{{ url_for('contact') }}" style="color:var(--brass-hi)">contact form</a>. Operator: independently run from Lahore, Punjab, Pakistan.</p>
+  </div>
+</section>
+{% endblock %}
