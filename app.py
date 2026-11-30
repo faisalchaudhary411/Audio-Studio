@@ -2108,6 +2108,7 @@ def sitemap():
         ("/blog", "0.7", "weekly", None),
         # /activate and /upgrade intentionally omitted — utility pages, noindex
         ("/privacy", "0.3", "yearly", None),
+        ("/cookies", "0.3", "yearly", None),
         ("/terms", "0.3", "yearly", None),
         ("/about", "0.4", "yearly", None),
         ("/how-we-test", "0.4", "yearly", None),
@@ -2211,6 +2212,11 @@ def llms_txt():
 @app.route("/privacy")
 def privacy():
     return render_template("privacy.html")
+
+
+@app.route("/cookies")
+def cookies():
+    return render_template("cookies.html")
 
 
 @app.route("/terms")
@@ -4323,7 +4329,7 @@ _RESERVED_ROOT_SLUGS = {
     "about", "account", "activate", "admin", "ads.txt", "blog", "contact",
     "developers", "favicon.ico", "forgot-password", "fs-callback",
     "healthz", "how-we-test", "login", "logout", "pricing", "privacy",
-    "redeem", "request-status", "resend-key", "robots.txt", "sitemap.xml",
+    "cookies", "redeem", "request-status", "resend-key", "robots.txt", "sitemap.xml",
     "llms.txt", "static", "studio", "terms", "tools", "unlock-device",
     "upgrade", "voice-cloning", "voices",
     # not actual @app.route paths, but reserve them anyway since a slug
